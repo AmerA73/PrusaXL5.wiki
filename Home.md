@@ -3,6 +3,6 @@ Here, you’ll find instructions on loading filament, preparing your model, and 
 
 [Loading Filament](https://github.com/AmerA73/PrusaXL5/wiki/_new#2-select-toolhead)
 
-[Preparing Your Model]()
+[Preparing Your Model](https://github.com/AmerA73/PrusaXL5/wiki/_new)
 
 [Starting a Print]()
