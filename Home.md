@@ -5,4 +5,4 @@ Here, you’ll find instructions on loading filament, preparing your model, and 
 
 [Preparing Your Model](https://github.com/AmerA73/PrusaXL5/wiki/_new)
 
-[Starting a Print]()
+[Starting a Print](https://github.com/AmerA73/PrusaXL5/wiki/_new)
